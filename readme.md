@@ -1,0 +1,1 @@
+This is the backend API for the Visual Softech Assignment. The backend is developed using .NET Web API (C#), SQL Server, JWT Authentication, and Swagger. The frontend communicates with this backend using AJAX requests.
